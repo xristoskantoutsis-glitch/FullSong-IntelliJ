@@ -1,0 +1,4 @@
+out/
+*.class
+*.wav
+.idea/workspace.xml
